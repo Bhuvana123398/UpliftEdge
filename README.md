@@ -14,7 +14,6 @@ Traditional predictive models estimate customer response probability. UpliftEdge
 
 Interactive Streamlit dashboard for customer-level uplift analysis and marketing campaign decision simulation.
 
----
 
 ## Problem
 
@@ -25,8 +24,6 @@ Marketing teams often operate with limited campaign budgets. Contacting every cu
 - Customers whose response may decrease after intervention
 
 UpliftEdge prioritizes customers for whom the marketing intervention itself is predicted to make the greatest difference.
-
----
 
 ## Dataset
 
@@ -43,8 +40,6 @@ For uplift modeling:
 - **Treatment:** Customer received an email
 - **Control:** Customer received no email
 - **Target:** Customer visit (`visit`)
-
----
 
 ## Approach
 
@@ -63,8 +58,6 @@ The end-to-end workflow includes:
 11. ROI comparison
 12. Streamlit dashboard deployment
 
----
-
 ## Model Performance
 
 | Model | Qini AUC |
@@ -73,8 +66,6 @@ The end-to-end workflow includes:
 | T-Learner | 0.0224 |
 
 The **S-Learner** achieved the stronger Qini AUC and was selected for customer-level uplift estimation.
-
----
 
 ## Customer Segmentation
 
@@ -101,8 +92,6 @@ Customers unlikely to respond under either treatment or control.
 **Sleeping Dog**  
 Customers whose predicted response may decrease after receiving the intervention.
 
----
-
 ## Explainability
 
 SHAP analysis was used to identify characteristics with the strongest influence on model predictions.
@@ -120,8 +109,6 @@ Important model drivers included:
 - Men's Purchases
 
 This provides an interpretable view of the model rather than treating uplift predictions as a black box.
-
----
 
 ## Campaign Decision Simulator
 
@@ -154,8 +141,6 @@ Scenario assumptions:
 
 > Financial values are adjustable scenario assumptions used to demonstrate the business decision layer. They are not observed campaign economics from the original Hillstrom experiment.
 
----
-
 ## Key Result
 
 Under the 30% targeting scenario, uplift-based targeting produced approximately:
@@ -165,8 +150,6 @@ Under the 30% targeting scenario, uplift-based targeting produced approximately:
 - **15.60% estimated ROI**, compared with 2.36% for response targeting and -16.06% for random targeting
 
 The results demonstrate how uplift modeling can prioritize customers based on **incremental treatment effect** instead of response probability alone.
-
----
 
 ## Dashboard
 
@@ -193,8 +176,6 @@ Provides:
 - ROI comparison
 - Business recommendations
 
----
-
 ## Dashboard Preview
 
 ### Customer Intelligence
@@ -204,8 +185,6 @@ Provides:
 ### Campaign Decision Simulator
 
 ![Campaign Decision Simulator](screenshots/campaign_simulator.png)
-
----
 
 ## Technology Stack
 
@@ -218,8 +197,6 @@ Provides:
 - Matplotlib
 - Streamlit
 - Joblib
-
----
 
 ## Project Structure
 
@@ -247,9 +224,6 @@ UpliftEdge/
 ├── README.md
 ├── requirements.txt
 └── requirements-model.txt
-```
-
----
 
 ## Run Locally
 
@@ -270,15 +244,12 @@ Run the application:
 
 ```bash
 streamlit run app.py
-```
+
 
 For notebook/model-development dependencies:
 
 ```bash
 pip install -r requirements-model.txt
-```
-
----
 
 ## Live Application
 
